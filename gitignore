@@ -1,0 +1,5 @@
+.env
+*.db
+today.csv
+~$*.xlsx
+__pycache__/
